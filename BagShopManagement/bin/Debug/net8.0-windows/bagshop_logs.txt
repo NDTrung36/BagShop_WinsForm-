@@ -1,0 +1,58 @@
+2025-10-27 15:53:05 [ExecuteScalar] A connection was successfully established with the server, but then an error occurred during the login process. (provider: SSL Provider, error: 0 - The certificate chain was issued by an authority that is not trusted.)
+2025-10-27 15:58:29 [ExecuteScalar] A connection was successfully established with the server, but then an error occurred during the login process. (provider: SSL Provider, error: 0 - The certificate chain was issued by an authority that is not trusted.)
+2025-10-28 16:03:15 HoaDon saved: HDB20251028160315
+2025-10-28 16:22:42 SaveHoaDon error: The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-10-28 16:22:42 Checkout failed (rollback): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-10-28 16:22:44 SaveHoaDon error: The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-10-28 16:22:44 Checkout failed (rollback): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-10-28 16:22:46 SaveHoaDon error: The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-10-28 16:22:46 Checkout failed (rollback): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-10-28 16:22:58 SaveHoaDon error: The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-10-28 16:22:58 Checkout failed (rollback): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-10-28 16:23:02 SaveHoaDon error: The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-10-28 16:23:02 Checkout failed (rollback): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-10-28 16:23:03 SaveHoaDon error: The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-10-28 16:23:03 Checkout failed (rollback): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-10-28 17:18:55 SaveHoaDon error: The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-10-28 17:18:55 Checkout failed (rollback): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-10-28 17:19:00 SaveHoaDon error: The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-10-28 17:19:00 Checkout failed (rollback): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-10-28 22:05:31 SaveHoaDon error: The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-10-28 22:05:31 Checkout failed (rollback): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-11-01 19:22:37 SaveHoaDon error: The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-11-01 19:22:38 Checkout failed (rollback): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-11-01 19:22:41 SaveHoaDon error: The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-11-01 19:22:41 Checkout failed (rollback): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-11-01 19:24:22 SaveHoaDon error: The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-11-01 19:24:22 Checkout failed (rollback): The INSERT statement conflicted with the FOREIGN KEY constraint "FK_HoaDonBan_KhachHang". The conflict occurred in database "BagShopManagementDB", table "dbo.KhachHang", column 'MaKH'.
+The statement has been terminated.
+2025-11-01 19:31:41 HoaDon saved: HDB20251101193141
+2025-11-01 19:31:55 HoaDon saved: HDB20251101193155
+2025-11-01 19:39:34 HoaDon saved: HDB20251101193934
+2025-11-01 19:42:37 HoaDon saved: HDB20251101194237
+2025-11-01 19:43:36 HoaDon saved: HDB20251101194336
+2025-11-01 19:57:26 HoaDon updated: HDB20251101194336
+2025-11-01 20:06:23 HoaDon saved: HDB20251101200623
